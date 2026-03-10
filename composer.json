@@ -1,0 +1,40 @@
+{
+    "name": "psc-acme/monitor-product",
+    "description": "Package monitor-product for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\MonitorProduct\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "ramsey/uuid": "^4.0",
+        "symfony/string": "^7.0",
+        "doctrine/dbal": "^4.0",
+        "symfony/process": "^7.0",
+        "symfony/event-dispatcher": "^7.0"
+    },
+    "require-dev": {
+        "behat/behat": "^3.14",
+        "symfony/phpunit-bridge": "^7.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
